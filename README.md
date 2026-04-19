@@ -1,5 +1,5 @@
 # teal-web-template
-Site internet de l'**A**ssociation **H**istorique et **T**echnique des **I**ndustriels **R**ichard
+A template for Teal web development with MariaDB and Debian docker containers 
 
 ## Setup
 ```sh
